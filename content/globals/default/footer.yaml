@@ -4,4 +4,18 @@ copy:
     content:
       -
         type: text
-        text: FOOTER CONTENT
+        text: 'RenterAid is a service of '
+      -
+        type: text
+        marks:
+          -
+            type: link
+            attrs:
+              href: 'https://lacahsa.gov/'
+              rel: null
+              target: _blank
+              title: null
+        text: LACAHSA
+      -
+        type: text
+        text: '. Copyright 2026.'
