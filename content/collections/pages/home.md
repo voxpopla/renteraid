@@ -314,7 +314,7 @@ about:
       content:
         -
           type: text
-          text: 'RenterAid includes many different kinds of short-term support, from legal aid to help with moving expenses. This program is for renters in a tough spot right now, not folks who need a long-term solution, homeowners, or those experiencing homelessness.'
+          text: 'RenterAid includes many different kinds of short-term support, from legal aid to money for moving expenses. This program is for renters in a tough spot right now, not folks who need a long-term solution, homeowners, or those experiencing homelessness.'
     -
       type: paragraph
       content:
@@ -326,7 +326,91 @@ about:
       content:
         -
           type: text
-          text: 'RenterAid is possible thanks to the support of L.A. County taxpayers and the cities of [Eligible jurisdictions].'
+          text: 'RenterAid is possible thanks to the support of L.A. County taxpayers and the following cities and public sector organizations:'
+    -
+      type: bulletList
+      content:
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'Burbank-Glendale-Pasadena Regional Housing Trust'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'City of Glendale'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'City of Long Beach'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'City of Santa Clarita'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'Gateway Cities Council of Governments'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'Las Virgenes/Malibu Council of Governments'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'North County Transportation Coalition'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'South Bay Cities Council of Governments'
+        -
+          type: listItem
+          content:
+            -
+              type: paragraph
+              content:
+                -
+                  type: text
+                  text: 'Westside Cities Council of Governments'
 faqs:
   header: FAQs
   questions:
@@ -355,22 +439,35 @@ faqs:
                       text: 'Apply online.'
                     -
                       type: text
-                      text: ' Fill out the RenterAid application. If you need help, Renter Outreach staff can help you apply at [phone / locations].'
-            -
-              type: listItem
-              content:
-                -
-                  type: paragraph
-                  content:
+                      text: ' Fill out the '
                     -
                       type: text
                       marks:
                         -
-                          type: bold
-                      text: 'You’ll get a confirmation.'
+                          type: link
+                          attrs:
+                            href: 'https://renter-aid-la.jotform.com/263406389300960'
+                            rel: null
+                            target: _blank
+                            title: null
+                      text: 'RenterAid application'
                     -
                       type: text
-                      text: ' After you submit your application, we’ll send you an email or text message saying we got your application. Keep this message.'
+                      text: '. If you need help, email '
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: link
+                          attrs:
+                            href: 'mailto:pathprevention@epath.org'
+                            rel: null
+                            target: null
+                            title: null
+                      text: pathprevention@epath.org
+                    -
+                      type: text
+                      text: ' to contact Renter Outreach.'
             -
               type: listItem
               content:
@@ -385,7 +482,7 @@ faqs:
                       text: 'You’ll get your eligibility decision the same day.'
                     -
                       type: text
-                      text: " We will review your application and send another email or text message letting you know if you are eligible. Please know that eligibility does not guarantee support.\_If we think we can help, we’ll go over the next steps. If we cannot offer you financial or legal support, the email or message will say why, list other places to get help, and explain how to appeal."
+                      text: ' Our objective and automated review process will evaluate your application and we will send email letting you know if you are eligible. Please know that eligibility does not guarantee support. If we think we can help, we’ll go over the next steps. If we cannot offer you financial or legal support, the email or message will say why, list other places to get help, and explain how to appeal.'
             -
               type: listItem
               content:
@@ -400,7 +497,7 @@ faqs:
                       text: 'If you are eligible, one of our partners will contact you.'
                     -
                       type: text
-                      text: ' RenterAid works through partner organizations. One of our partners will reach out within 3-5 business days to confirm your information, help you gather documents, and work out what kind of help you need.'
+                      text: ' RenterAid works through partner organizations. Someone from our partner organization PATH will reach out within five business days to verify your information, help you gather documents, and work out what kind of help you need.'
             -
               type: listItem
               content:
@@ -412,10 +509,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If you’re approved, we will pay your landlord or you directly. '
+                      text: 'If you’re approved, we will pay your landlord or you directly.'
                     -
                       type: text
-                      text: "\_If you’re approved for financial help, it will most likely go straight to your landlord, utility company, or other vendor. In some cases, it can go to you directly."
+                      text: ' If you’re approved for financial help, it will most likely go straight to your landlord, utility company, or other vendor. In some cases, it can go to you directly.'
             -
               type: listItem
               content:
@@ -431,6 +528,21 @@ faqs:
                     -
                       type: text
                       text: ' If you have court papers for an eviction, we will send your information (with your consent) to a legal services provider. You do not need to be approved for financial support to get free legal help.'
+            -
+              type: listItem
+              content:
+                -
+                  type: paragraph
+                  content:
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: bold
+                      text: 'You can file an appeal or grievance. '
+                    -
+                      type: text
+                      text: 'If you are ruled not eligible and think there has been a mistake, you can file an appeal. If you are eligible and feel the process is not treating you fairly, you can file a grievance. In either case, the email with your eligibility confirmation will tell you how to proceed.'
     -
       id: EDejtxjO
       open_on_load: false
@@ -467,10 +579,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If you are eligible, a partner will reach out in 3-5 days. '
+                      text: 'If you are eligible, a partner will reach out within five business days.'
                     -
                       type: text
-                      text: "RenterAid works through partner organizations. One of these will reach out within 3-5 business days to verify your information and go over the next steps. We understand how valuable time is when you’re in a crisis and we will make every effort to contact you sooner if possible.\_"
+                      text: ' One of our partner organizations will reach out to verify your information and go over the next steps. We understand how valuable time is when you’re in a crisis and we will make every effort to contact you sooner if possible.'
             -
               type: listItem
               content:
@@ -520,7 +632,7 @@ faqs:
     -
       id: Y3bmZpSC
       open_on_load: false
-      header: 'Who will be contacting me?'
+      header: 'Who will contact me and how?'
       copy:
         -
           type: paragraph
@@ -533,7 +645,7 @@ faqs:
               text: 'First: '
             -
               type: text
-              text: 'RenterAid will email or text you based on your preference with 1) confirmation that we received your application and 2) an answer about whether or not you are eligible.'
+              text: 'We will email you with a copy of your application and an answer about whether or not you are eligible.'
         -
           type: paragraph
           content:
@@ -542,7 +654,7 @@ faqs:
               marks:
                 -
                   type: bold
-              text: 'Then it depends on your situation:'
+              text: 'Then: It depends on your situation.'
         -
           type: bulletList
           content:
@@ -557,10 +669,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If you are eligible for RenterAid support: '
+                      text: 'If you are eligible for RenterAid support:'
                     -
                       type: text
-                      text: 'A coordinator from our partner organization, The People Concern, will reach out to discuss next steps.'
+                      text: ' A coordinator from one of our partner organizations will reach out to discuss next steps.'
             -
               type: listItem
               content:
@@ -572,10 +684,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If you aren’t eligible for financial assistance, but we can help you find other programs: '
+                      text: 'If you aren’t eligible for financial assistance, but we can help you find other programs:'
                     -
                       type: text
-                      text: 'A system navigator from The People Concern will reach out to discuss other ways they can help.'
+                      text: ' Someone from our navigation team will reach out to discuss other ways they can help.'
             -
               type: listItem
               content:
@@ -587,10 +699,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If you received court papers for an eviction: '
+                      text: 'If you received court papers for an eviction:'
                     -
                       type: text
-                      text: 'An eviction defense attorney from Stay Housed LA will contact you to discuss free legal help.'
+                      text: ' An eviction defense attorney from Stay Housed LA will contact you to discuss free legal help.'
             -
               type: listItem
               content:
@@ -602,10 +714,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'If someone helped with your application or you need help gathering your papers: '
+                      text: 'If someone helped with your application or you need help gathering your papers:'
                     -
                       type: text
-                      text: 'A member of our renter outreach team will be in touch.'
+                      text: ' A member of our renter outreach team will be in touch.'
         -
           type: paragraph
           content:
@@ -614,10 +726,10 @@ faqs:
               marks:
                 -
                   type: bold
-              text: 'After that: '
+              text: 'After that:'
             -
               type: text
-              text: 'If you need more help after that, your coordinator may connect you with legal help for other housing problems, or with Relocation and Stabilization staff if you need to move.'
+              text: ' if you need more help, your coordinator may connect you with legal help for other housing problems, or with relocation and stabilization staff if you need to move.'
         -
           type: paragraph
           content:
@@ -627,59 +739,6 @@ faqs:
                 -
                   type: bold
               text: 'RenterAid staff will never ask you to pay to apply or to get help.'
-    -
-      id: nkUNwN18
-      open_on_load: false
-      header: 'How will I be contacted?'
-      copy:
-        -
-          type: bulletList
-          content:
-            -
-              type: listItem
-              content:
-                -
-                  type: paragraph
-                  content:
-                    -
-                      type: text
-                      marks:
-                        -
-                          type: bold
-                      text: 'Confirmation:'
-                    -
-                      type: text
-                      text: ' by email or text message, right after you apply.'
-            -
-              type: listItem
-              content:
-                -
-                  type: paragraph
-                  content:
-                    -
-                      type: text
-                      marks:
-                        -
-                          type: bold
-                      text: 'Eligibility decision:'
-                    -
-                      type: text
-                      text: ' by email or text, the same day you apply.'
-            -
-              type: listItem
-              content:
-                -
-                  type: paragraph
-                  content:
-                    -
-                      type: text
-                      marks:
-                        -
-                          type: bold
-                      text: 'Next steps:'
-                    -
-                      type: text
-                      text: ' If you are eligible or referred for help, staff will contact you using your preferred method: by phone, text, or email.'
         -
           type: paragraph
           content:
@@ -730,7 +789,7 @@ faqs:
           content:
             -
               type: text
-              text: 'If we cannot reach you after 3 tries over 14 days, your application will be marked inactive. If someone else should be contacted when we cannot reach you, you can list them in the application.'
+              text: 'If we cannot reach you after 3 tries over 14 days, your application will be marked inactive. If we should contact someone else when we cannot reach you, you can list them in the application.'
     -
       id: PnUsLu8v
       open_on_load: false
@@ -750,10 +809,7 @@ faqs:
               marks:
                 -
                   type: bold
-              text: 'Financial support'
-            -
-              type: text
-              text: "\_"
+              text: 'Financial Support'
         -
           type: bulletList
           content:
@@ -768,10 +824,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'Confirmation: 14 business days. '
+                      text: 'Confirmation: 14 business days.'
                     -
                       type: text
-                      text: "Once your coordinator contacts you, our goal is to collect your papers, verify your information, and approve your help within 14 business days.\_"
+                      text: ' Once your coordinator contacts you, our goal is to collect your papers, verify your information, and approve your help within 14 business days.'
             -
               type: listItem
               content:
@@ -783,10 +839,10 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: 'Payment: 5 business days. '
+                      text: 'Payment: 5 business days.'
                     -
                       type: text
-                      text: "If your info checks out and you qualify for financial help, payment is then usually sent to your landlord or vendor within 5 business days. Emergencies, such as an upcoming lockout or a utility shutoff, can be paid faster.\_"
+                      text: ' If your info checks out and you qualify for financial help, payment is then usually sent to your landlord or vendor within five business days. Emergencies, such as an upcoming lockout or a utility shutoff, can be paid faster.'
         -
           type: paragraph
           content:
@@ -795,7 +851,7 @@ faqs:
               marks:
                 -
                   type: bold
-              text: 'Legal help'
+              text: 'Legal Help'
         -
           type: bulletList
           content:
@@ -813,7 +869,7 @@ faqs:
                       marks:
                         -
                           type: bold
-                      text: '3 business days'
+                      text: 'five business days'
                     -
                       type: text
                       text: ' of the referral.'
@@ -868,7 +924,7 @@ faqs:
           content:
             -
               type: text
-              text: "Whether or not you qualify for RenterAid, you may still be able to get help from these other resources.\_"
+              text: 'Whether or not you qualify for RenterAid, you may still be able to get help from these other resources.'
         -
           type: paragraph
           content:
@@ -905,7 +961,21 @@ faqs:
               text: 'If you are currently experiencing homelessness:'
             -
               type: text
-              text: ' Dial 2-1-1 or visit 211la.org. They can connect you to shelter, food, utility and other help near you.'
+              text: ' Dial 2-1-1 or visit '
+            -
+              type: text
+              marks:
+                -
+                  type: link
+                  attrs:
+                    href: 'https://www.211la.org/'
+                    rel: null
+                    target: _blank
+                    title: null
+              text: 211la.org
+            -
+              type: text
+              text: '. They can connect you to shelter, food, and other help near you.'
         -
           type: paragraph
           content:
@@ -914,7 +984,7 @@ faqs:
               marks:
                 -
                   type: bold
-              text: "For renters:\_"
+              text: 'For renters:'
         -
           type: bulletList
           content:
@@ -937,13 +1007,7 @@ faqs:
                       text: 'Stay Housed LA'
                     -
                       type: text
-                      marks:
-                        -
-                          type: bold
-                      text: ' '
-                    -
-                      type: text
-                      text: 'offers free legal help and workshops. You can also call them at (888) 694-0040.'
+                      text: ' offers free legal help and workshops. You can also call them at (888) 694-0040.'
             -
               type: listItem
               content:
@@ -966,7 +1030,7 @@ faqs:
                       text: 'resources for renters on their website'
                     -
                       type: text
-                      text: ", including information about renters’ rights,\_ immigration programs, and more. You can also call (800) 593-8222."
+                      text: ', including information about renters’ rights, immigration programs, and more. You can also call (800) 593-8222.'
         -
           type: paragraph
           content:
@@ -978,7 +1042,7 @@ faqs:
               text: 'If you are experiencing domestic violence, intimate partner violence, or stalking:'
             -
               type: text
-              text: ' Call the L.A. County Domestic Violence Hotline at (800) 978-3600. It is available 24/7. If you’re not safe, call 911.'
+              text: ' Call the L.A. County Domestic Violence Hotline at (800) 978-3600. It is free, confidential, and available 24/7. If you’re not safe, call 911. You can also call the National Domestic Violence Hotline at (800) 799-7233 (or text START to 88788).'
         -
           type: paragraph
           content:
@@ -987,10 +1051,10 @@ faqs:
               marks:
                 -
                   type: bold
-              text: 'If you have been forced, deceived, or coerced into sex or work: '
+              text: 'If you have been forced, deceived, or coerced into any kind of labor, sex, or exploitation:'
             -
               type: text
-              text: 'You can call the National Human Trafficking Hotline at (888) 373-7888.'
+              text: ' You can call the National Human Trafficking Hotline at (888) 373-7888 and the Coalition to Abolish Slavery & Trafficking at (888) 539-2373.'
     -
       id: 3rdPbp9yBHgkzW13LAT9f
       open_on_load: false
@@ -1018,7 +1082,21 @@ faqs:
           content:
             -
               type: text
-              text: 'If you think we made the wrong decision, you can appeal by emailing XXXX@XXXX or calling (YYY) YYY-YYYY.'
+              text: 'If you think we made the wrong decision, you can appeal by emailing '
+            -
+              type: text
+              marks:
+                -
+                  type: link
+                  attrs:
+                    href: 'mailto:renteraidappeals@thepeopleconcern.org'
+                    rel: null
+                    target: null
+                    title: null
+              text: renteraidappeals@thepeopleconcern.org
+            -
+              type: text
+              text: .
         -
           type: paragraph
           content:
@@ -1035,19 +1113,33 @@ faqs:
           content:
             -
               type: text
-              text: "No matter what you’re going through, you deserve to be treated with dignity and respect.\_"
+              text: 'No matter what you’re going through, you deserve to be treated with dignity and respect.'
         -
           type: paragraph
           content:
             -
               type: text
-              text: "RenterAid is a new program that is unprecedented in L.A. County and the demand for help is extremely high. Regardless, nothing is worse in a crisis than being asked to wait, or not hearing back from those who have offered assistance.\_"
+              text: 'RenterAid is a new program that is unprecedented in L.A. County and the demand for help is extremely high. Regardless, nothing is worse in a crisis than being asked to wait, or not hearing back from those who have offered assistance.'
         -
           type: paragraph
           content:
             -
               type: text
-              text: 'Our goals are to get you a fast answer, move quickly if we can help, and point you to other resources if we can’t. If we fall short of our goals, we want to know. Reach out to us by emailing [XXX@XXXXX.XXX].'
+              text: 'Our goals are to get you a fast answer, move quickly if we can help, and point you to other resources if we can’t. If we fall short of our goals, we want to know. Contact our outreach team by emailing '
+            -
+              type: text
+              marks:
+                -
+                  type: link
+                  attrs:
+                    href: 'mailto:pathprevention@epath.org'
+                    rel: null
+                    target: null
+                    title: null
+              text: pathprevention@epath.org
+            -
+              type: text
+              text: .
         -
           type: paragraph
           content:
@@ -1068,7 +1160,35 @@ faqs:
                   content:
                     -
                       type: text
-                      text: 'You have the right to appeal RenterAid’s decision if you believe there has been an error. Appeals will not negatively affect you in any way. To make an appeal, [CLICK/CALL/EMAIL?]'
+                      text: 'You have the right to appeal RenterAid’s decision if you believe there has been an error. Appeals will not negatively affect you in any way. To make an appeal yourself, email '
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: link
+                          attrs:
+                            href: 'mailto:renteraidappeals@thepeopleconcern.org'
+                            rel: null
+                            target: null
+                            title: null
+                      text: renteraidappeals@thepeopleconcern.org
+                    -
+                      type: text
+                      text: '. For additional support with an appeal, email '
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: link
+                          attrs:
+                            href: 'mailto:pathprevention@epath.org'
+                            rel: null
+                            target: null
+                            title: null
+                      text: pathprevention@epath.org
+                    -
+                      type: text
+                      text: .
             -
               type: listItem
               content:
@@ -1077,7 +1197,21 @@ faqs:
                   content:
                     -
                       type: text
-                      text: 'You have the right to file a grievance if you feel you are not being treated fairly and promptly. To file a grievance, [click on this link] or call (xxx) xxx-xxxx.'
+                      text: 'You have the right to file a grievance if you feel you receive an email confirming your eligibility for RenterAid and feel you are not being treated fairly and promptly. To file a grievance, email '
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: link
+                          attrs:
+                            href: 'mailto:renteraidgrievance@lacahsa.gov'
+                            rel: null
+                            target: null
+                            title: null
+                      text: renteraidgrievance@lacahsa.gov
+                    -
+                      type: text
+                      text: .
             -
               type: listItem
               content:
@@ -1086,7 +1220,7 @@ faqs:
                   content:
                     -
                       type: text
-                      text: 'You have the right to ask for help from an advocate. To request help, [CLICK/CALL/EMAIL?]'
+                      text: 'You have the right to ask someone you know to advocate on your behalf. Be sure to include contact information when you fill out the application.'
             -
               type: listItem
               content:
@@ -1095,7 +1229,21 @@ faqs:
                   content:
                     -
                       type: text
-                      text: 'You have the right to language access. If you need help with translation, [CLICK/CALL/EMAIL?]'
+                      text: 'You have the right to language access. If you need help with translation, email '
+                    -
+                      type: text
+                      marks:
+                        -
+                          type: link
+                          attrs:
+                            href: 'mailto:pathprevention@epath.org'
+                            rel: null
+                            target: null
+                            title: null
+                      text: pathprevention@epath.org
+                    -
+                      type: text
+                      text: .
     -
       id: LwR91hExNKavzC9nrHJrf
       open_on_load: false
@@ -1190,5 +1338,5 @@ faqs:
               text: 'Waivers are available for households that have difficulty obtaining the required documentation. To request a waiver, [PROCESS FOR REQUESTING A WAIVER].'
 author: b8b55cce-0299-4994-bea3-c2e706f6cde1
 updated_by: 4ed2d460-6c66-4b53-ae04-9f15e240cbcc
-updated_at: 1797884887
+updated_at: 1797885834
 ---
