@@ -8,8 +8,8 @@ hero:
   copy: 'RenterAid can help you fight eviction and pay for rent, utilities, and moving expenses.'
   button:
     label: 'Apply Now'
-    link: '#'
-    open_in_new_tab: false
+    link: 'https://renter-aid-la.jotform.com/263406389300960'
+    open_in_new_tab: true
   logo_tagline: 'A service of the LA County Affordable Housing Solutions Agency'
   logos:
     - lacahsalogo_lockup_brand-344-px.png
@@ -46,10 +46,10 @@ how_it_works:
                   content:
                     -
                       type: text
-                      text: 'Eligibility Requirements'
                       marks:
                         -
                           type: bold
+                      text: 'Eligibility Requirements'
                 -
                   type: bulletList
                   content:
@@ -61,18 +61,7 @@ how_it_works:
                           content:
                             -
                               type: text
-                              text: 'You live in L.A. County (not sure? '
-                            -
-                              type: text
-                              text: 'Check here'
-                              marks:
-                                -
-                                  type: link
-                                  attrs:
-                                    href: '#'
-                            -
-                              type: text
-                              text: )
+                              text: 'You live in L.A. County (the application form will check for you if you’re not sure)'
                     -
                       type: listItem
                       content:
@@ -84,12 +73,15 @@ how_it_works:
                               text: 'Your household income is at or below 80% of Area Median Income (use '
                             -
                               type: text
-                              text: 'this tool'
                               marks:
                                 -
                                   type: link
                                   attrs:
                                     href: '#'
+                                    rel: null
+                                    target: null
+                                    title: null
+                              text: 'this tool'
                             -
                               type: text
                               text: ' to find your AMI)'
@@ -122,7 +114,7 @@ how_it_works:
           content:
             -
               type: text
-              text: 'You should know before you apply that people who are eligible may not end up receiving help from RenterAid. Many people in L.A. County need and deserve help and resources are limited. If we are not able to provide legal or financial support directly, we will try to connect you to other programs.'
+              text: 'You should know before you apply that some people who are eligible will not end up receiving help from RenterAid. Many people in L.A. County need and deserve help, and resources are limited. Every applicant goes through the same automated, objective evaluation, and the program serves only those who score at the highest level of risk.'
     -
       id: 57w6PQj5
       open_on_load: false
@@ -222,118 +214,35 @@ how_it_works:
           content:
             -
               type: text
-              text: "Applications can be completed online or in-person. If you need assistance, there are people available to answer your questions or walk you through the application process.\_"
-        -
-          type: set
-          attrs:
-            id: 6fao5KOQyhoUeJeGJs8KN
-            values:
-              type: callout
-              copy:
+              text: 'Applications can be '
+            -
+              type: text
+              marks:
                 -
-                  type: bulletList
-                  content:
-                    -
-                      type: listItem
-                      content:
-                        -
-                          type: paragraph
-                          content:
-                            -
-                              type: text
-                              text: 'Apply online'
-                        -
-                          type: bulletList
-                          content:
-                            -
-                              type: listItem
-                              content:
-                                -
-                                  type: paragraph
-                                  content:
-                                    -
-                                      type: text
-                                      text: 'Click here to complete your application online.'
-                    -
-                      type: listItem
-                      content:
-                        -
-                          type: paragraph
-                          content:
-                            -
-                              type: text
-                              text: 'Apply in person'
-                        -
-                          type: bulletList
-                          content:
-                            -
-                              type: listItem
-                              content:
-                                -
-                                  type: paragraph
-                                  content:
-                                    -
-                                      type: text
-                                      text: 'To apply for RenterAid in person, please visit one of our access points:'
-                                -
-                                  type: bulletList
-                                  content:
-                                    -
-                                      type: listItem
-                                      content:
-                                        -
-                                          type: paragraph
-                                          content:
-                                            -
-                                              type: text
-                                              marks:
-                                                -
-                                                  type: italic
-                                              text: 'Coming soon'
-                    -
-                      type: listItem
-                      content:
-                        -
-                          type: paragraph
-                          content:
-                            -
-                              type: text
-                              text: 'Call for additional help'
-                        -
-                          type: bulletList
-                          content:
-                            -
-                              type: listItem
-                              content:
-                                -
-                                  type: paragraph
-                                  content:
-                                    -
-                                      type: text
-                                      text: 'Call or email the Renter Outreach team to have someone help you with your application.'
-                                -
-                                  type: bulletList
-                                  content:
-                                    -
-                                      type: listItem
-                                      content:
-                                        -
-                                          type: paragraph
-                                          content:
-                                            -
-                                              type: text
-                                              text: 'Phone:'
-                                    -
-                                      type: listItem
-                                      content:
-                                        -
-                                          type: paragraph
-                                          content:
-                                            -
-                                              type: text
-                                              text: 'Email:'
-        -
-          type: paragraph
+                  type: link
+                  attrs:
+                    href: 'https://renter-aid-la.jotform.com/263406389300960'
+                    rel: null
+                    target: _blank
+                    title: null
+              text: 'completed online'
+            -
+              type: text
+              text: '. If you need assistance, email '
+            -
+              type: text
+              marks:
+                -
+                  type: link
+                  attrs:
+                    href: 'mailto:pathprevention@epath.org'
+                    rel: null
+                    target: null
+                    title: null
+              text: pathprevention@epath.org
+            -
+              type: text
+              text: '. Someone will get in touch to answer your questions and walk you through the application process.'
     -
       id: rva9BlRX
       open_on_load: false
@@ -344,7 +253,7 @@ how_it_works:
           content:
             -
               type: text
-              text: 'After you click Submit, you will receive a confirmation email or text. RenterAid staff will attempt to contact you within 30 days regarding next steps or additional information needed, if you are found to be eligible.'
+              text: 'After you click Submit, we will immediately send you an email letting you know if you are eligible or not. If you don’t see an email, try looking in your spam or junk folder.'
         -
           type: set
           attrs:
@@ -353,26 +262,35 @@ how_it_works:
               type: callout
               copy:
                 -
-                  type: bulletList
+                  type: paragraph
                   content:
                     -
-                      type: listItem
-                      content:
+                      type: text
+                      marks:
                         -
-                          type: paragraph
-                          content:
-                            -
-                              type: text
-                              text: 'Check your spam or junk folder and keep an eye on your preferred method of communication.'
+                          type: bold
+                      text: 'If you are eligible: '
                     -
-                      type: listItem
-                      content:
+                      type: text
+                      text: 'Someone from our partner organization, PATH, will reach out within five business days to verify your information and go over the next steps.'
+                -
+                  type: paragraph
+                  content:
+                    -
+                      type: text
+                      marks:
                         -
-                          type: paragraph
-                          content:
-                            -
-                              type: text
-                              text: 'We will verify all applications, documents, and responses.'
+                          type: bold
+                      text: 'If you are not eligible: '
+                    -
+                      type: text
+                      text: 'We will explain why, offer alternatives, and tell you how to appeal.'
+        -
+          type: paragraph
+          content:
+            -
+              type: text
+              text: 'Our partners will eventually ask you for documents, such as your photo ID and proof of income, to verify your information before you can get assistance.'
         -
           type: paragraph
           content:
@@ -381,7 +299,7 @@ how_it_works:
               marks:
                 -
                   type: bold
-              text: 'We know it’s hard to be patient when you’re in danger of losing your home and 30 days feels like a long time. We will do our best to get back to you sooner, if we can.'
+              text: 'We know it’s hard to be patient when you’re in danger of losing your home and five days can feel like a long time. We will do our best to get back to you sooner, if we can.'
 about:
   header: 'What is RenterAid?'
   copy:
@@ -1272,5 +1190,5 @@ faqs:
               text: 'Waivers are available for households that have difficulty obtaining the required documentation. To request a waiver, [PROCESS FOR REQUESTING A WAIVER].'
 author: b8b55cce-0299-4994-bea3-c2e706f6cde1
 updated_by: 4ed2d460-6c66-4b53-ae04-9f15e240cbcc
-updated_at: 1794593445
+updated_at: 1797884887
 ---
